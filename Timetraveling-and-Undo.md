@@ -5,8 +5,8 @@
 
 You can visit a former commit using  
 ```
-$ git checkout commit-hash     - use commit hash to access
-$ git checkout HEAD~1 [2..]    - move back in steps from current HEAD positon
+$ git checkout commit-hash     # use commit hash to access
+$ git checkout HEAD~1 [2..]    # move back in steps from current HEAD positon
 ```
 HEAD is now pointing no longer to a branch but directly to a commit.  
 To reattach HEAD use  

@@ -15,7 +15,7 @@ $ git commit -m 'add README'
 ``` 
 githubs new convention for master is main  
 ```
-$ git branch -M main                 -optional, changes master to main  
+$ git branch -M main                 # optional, changes master to main  
 
 ##
 $ git remote add origin <paste URL>
@@ -69,12 +69,12 @@ Fetch lets you update your local repository without affecting your local workspa
 That means you can watch changes in [detached head mode](https://github.com/pytherik/learning-git/wiki/Branching#detached-head-mode) and if you  
 like them you can pull them to integrate them in your work.  
 ```
-$ git fetch origin <branch>  - fetches specific branch
-$ git fetch origin           - fetches all branches
-$ git fetch                  - defaults to git fetch origin
+$ git fetch origin <branch>  # fetches specific branch
+$ git fetch origin           # fetches all branches
+$ git fetch                  # defaults to git fetch origin
 
-$ git pull origin <branch>   - updates branch
-$ git pull                   - updates the active branch
+$ git pull origin <branch>   # updates branch
+$ git pull                   # updates the active branch
 $ git pull --all                       all branches    
 ```
 

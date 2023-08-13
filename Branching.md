@@ -10,12 +10,13 @@ and contains the latest commit-hash from that branch.
 List branches:  
 ``` 
 $ git branch 
-$ git branch -v         - info about last commit
+$ git branch -v         # info about last commit
 ```
 Switch to branch:  
 ```
-$ git switch <name> 
-$ git checkout <name>
+$ git switch <branch>          # automatically puts branch on track with origin/<branch>
+$ git checkout --track origin/<branch>
+$ git checkout origin/<branch> # only checks out to branch in detached head mode
 ```   
 list all remote branches of a cloned repo
 ```

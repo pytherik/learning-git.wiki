@@ -17,8 +17,8 @@ $ cd <repo>
 after creating the first file e.g. README.md
 ```
 $ git add <file> or
-$ git add .                - stage your changes
-$ git commit -m 'comment'  - commit staged changes, comment required!
+$ git add .                # stage your changes
+$ git commit -m 'comment'  # commit staged changes, comment required!
 ```
 
 
@@ -27,8 +27,8 @@ Now you're on the master-branch.
 You can now push it to a [Github repository.](https://github.com/pytherik/learning-git/wiki/Github-Basics)
 
 ```
-$ git status         - info about staged and unstaged changes
-$ git log            - info about commit history
+$ git status         # info about staged and unstaged changes
+$ git log            # info about commit history
 $ git log --pretty --oneline
 ```
 To get a nicer looking output from *git log*
