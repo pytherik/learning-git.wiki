@@ -52,11 +52,11 @@ Jetzt muss auf jedem github Account ein eigener public key hinterlegt werden:
 $ cat ~/.ssh/id_erik-berndt.pub
  ssh-ed25519 AAAAC3NzaC1lZDI1NTE5xxxxxxxxxxxxxxxxxOIZkMijAc5AzLOzbFujXvrXazYsF4n kdeb@kdeb 
 ```
-diesen kopieren und in den globalen github Settings  
+diesen kopieren und in den globalen github Settings eintragen  
   
 Settings -> SSH and GPG keys -> Button 'New SSH Key'  
 
-dort einen aussagekräftigen Namen wählen  
+und dort einen aussagekräftigen Namen wählen  
 
  
 ### SSH config file 
