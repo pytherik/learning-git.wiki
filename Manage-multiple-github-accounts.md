@@ -13,7 +13,7 @@ Enter same passphrase again:
 Your identification has been saved in id_erik-berndt
 Your public key has been saved in id_erik-berndt.pub
 The key fingerprint is:
-SHA256:iFkwZ5BxxxxxxxxxxxxxxxxxxxxpcOzNYsinJj3qQ kdeb@kdeb
+SHA256:iFkw...3qQ kdeb@kdeb
 The key's randomart image is:
 +--[ED25519 256]--+
 |=o+=Boo          |
@@ -42,15 +42,15 @@ The agent has no identities.
 $ ssh-add ~/.ssh/id_erik-berndt
 $ ssh-add ~/.ssh/id_rsa           # der zweite key, der bei mir schon angelegt war!
 $ ssh-add -l    # sieht dann in etwa so aus:
-3072 SHA256:7oe3NLftXS3x39tQVxxxxxxxxxxxxxx/wStHEHe5KQ kdeb@kdeb (RSA)
-256 SHA256:iFkwZ5BssGiVJtBo5xxxxxxxxxxxxxxzNYsinJj3qQ kdeb@kdeb (ED25519)
+3072 SHA256:7oe...5KQ kdeb@kdeb (RSA)
+256 SHA256:iFk...3qQ kdeb@kdeb (ED25519)
 ```
 ### github: public key hinterlegen
 
 Jetzt muss auf jedem github Account ein eigener public key hinterlegt werden:
 ```
 $ cat ~/.ssh/id_erik-berndt.pub
- ssh-ed25519 AAAAC3NzaC1lZDI1NTE5xxxxxxxxxxxxxxxxxOIZkMijAc5AzLOzbFujXvrXazYsF4n kdeb@kdeb 
+ ssh-ed25519 AAA...F4n kdeb@kdeb 
 ```
 diesen kopieren und in den globalen github Settings eintragen  
   
