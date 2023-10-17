@@ -70,13 +70,13 @@ darin wird für jeden Account ein Eintrag erstellt:
 ...
 ...
  22 # Default github account: pytherik
- 23 Host github.com                                                             
+ 23 Host github.com      # dieser Name kann nachträglich geädert werden ohne dass weitere Aktionen nötig sind                                                    
  24    HostName github.com                                                      
  25    PreferredAuthentications publickey                                       
  26    IdentityFile ~/.ssh/id_rsa                                               
  27                                                                             
  28 # Other github account: erik-berndt                                         
- 29 Host erik-berndt                                                            
+ 29 Host erik-berndt     # dieser Name kann nachträglich geädert werden ohne dass weitere Aktionen nötig sind                                                       
  30    HostName github.com                                                      
  31    PreferredAuthentications publickey                                       
  32    IdentityFile ~/.ssh/id_erik-berndt 
