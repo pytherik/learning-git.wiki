@@ -8,7 +8,7 @@ Zuerst muss für jeden Account ein SSH key erzeugt werden
 ssh-keygen -t ed25519
 Generating public/private ed25519 key pair.
 
-# filekann beliebig benannt werden
+# file kann beliebig benannt werden
 Enter file in which to save the key (/home/kdeb/.ssh/id_ed25519): id_erik-berndt
 
 # passphrase kann leer bleiben  
