@@ -66,8 +66,10 @@ wenn noch keine config Datei existiert, muss diese angelegt werden:
 $ touch ~/.ssh/config
 ```
 darin wird für jeden Account ein Eintrag erstellt:
-```bash
-# Default github account: pytherik
+```md
+...
+...
+ 22 # Default github account: pytherik
  23 Host github.com                                                             
  24    HostName github.com                                                      
  25    PreferredAuthentications publickey                                       
@@ -78,4 +80,20 @@ darin wird für jeden Account ein Eintrag erstellt:
  30    HostName github.com                                                      
  31    PreferredAuthentications publickey                                       
  32    IdentityFile ~/.ssh/id_erik-berndt 
+...
+...
+```
+### Verbindung testen
+
+```
+$ ssh-keyscan github.com >> .ssh/known_hosts 
+# github.com:22 SSH-2.0-babeld-dd067d10
+# github.com:22 SSH-2.0-babeld-dc5ec9be
+```
+wenn alles geklappt hat:
+```
+$ ssh -T git@github.com
+Hi pytherik! You've successfully authenticated, but GitHub does not provide shell access.
+$ ssh -T git@erik-berndt
+Hi erik-berndt! You've successfully authenticated, but GitHub does not provide shell access.
 ```
