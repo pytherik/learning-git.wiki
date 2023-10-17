@@ -1,5 +1,7 @@
 # Manage multiple github accounts
 
+### SSH Keys erzeugen 
+
 Zuerst muss für jeden Account ein SSH key erzeugt werden
 
 ```
@@ -25,12 +27,14 @@ The key's randomart image is:
 |                 |
 +----[SHA256]-----+
 ```
-Auf Windows muss eventuell der SSH Agent nachinstalliert werden:  
-PowerShell als Admin  
+> Auf Windows muss eventuell der SSH Agent nachinstalliert werden:  
+> PowerShell als Admin  
 ```
-Get-Service ssh-agent | Set-Service -StartupType Automatic -PassThru | Start-Service
-start-ssh-agent.cmd
+$ Get-Service ssh-agent | Set-Service -StartupType Automatic -PassThru | Start-Service
+$ start-ssh-agent.cmd
 ```
+### SSH Agent
+
 danach werden die private keys im SSH Agent eingetragen:
 ```
 $ ssh-add -l   # Auflistung aller vorhandenen Einträge
@@ -41,6 +45,8 @@ $ ssh-add -l    # sieht dann in etwa so aus:
 3072 SHA256:7oe3NLftXS3x39tQVxxxxxxxxxxxxxx/wStHEHe5KQ kdeb@kdeb (RSA)
 256 SHA256:iFkwZ5BssGiVJtBo5xxxxxxxxxxxxxxzNYsinJj3qQ kdeb@kdeb (ED25519)
 ```
+### github: public key hinterlegen
+
 Jetzt muss auf jedem github Account ein eigener public key hinterlegt werden:
 ```
 $ cat ~/.ssh/id_erik-berndt.pub
@@ -48,6 +54,28 @@ $ cat ~/.ssh/id_erik-berndt.pub
 ```
 diesen kopieren und in den globalen github Settings  
   
-Settings -> SSH and GPG keys  
-  
+Settings -> SSH and GPG keys -> Button 'New SSH Key'  
+
+dort einen aussagekräftigen Namen wählen  
+
  
+### SSH config file 
+
+wenn noch keine config Datei existiert, muss diese angelegt werden:
+```
+$ touch ~/.ssh/config
+```
+darin wird für jeden Account ein Eintrag erstellt:
+```bash
+# Default github account: pytherik
+ 23 Host github.com                                                             
+ 24    HostName github.com                                                      
+ 25    PreferredAuthentications publickey                                       
+ 26    IdentityFile ~/.ssh/id_rsa                                               
+ 27                                                                             
+ 28 # Other github account: erik-berndt                                         
+ 29 Host erik-berndt                                                            
+ 30    HostName github.com                                                      
+ 31    PreferredAuthentications publickey                                       
+ 32    IdentityFile ~/.ssh/id_erik-berndt 
+```
