@@ -13,14 +13,14 @@ Enter same passphrase again:
 Your identification has been saved in id_erik-berndt
 Your public key has been saved in id_erik-berndt.pub
 The key fingerprint is:
-SHA256:iFkwZ5BssGiVJtBo5184gJ6E3NFmnpcOzNYsinJj3qQ kdeb@kdeb
+SHA256:iFkwZ5BxxxxxxxxxxxxxxxxxxxxpcOzNYsinJj3qQ kdeb@kdeb
 The key's randomart image is:
 +--[ED25519 256]--+
 |=o+=Boo          |
-|oBoB+O           |
-|=.B.B * .        |
-|.o . # B         |
-|  . * O S        |
+|oBoB+ö           |
+|=.L.B * .        |
+|.z . # B         |
+|  . * S O        |
 |..+... .         |
 |.+ =             |
 |  E .            |
