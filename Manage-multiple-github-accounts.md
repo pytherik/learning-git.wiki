@@ -66,7 +66,7 @@ wenn noch keine config Datei existiert, muss diese angelegt werden:
 $ touch ~/.ssh/config
 ```
 darin wird für jeden Account ein Eintrag erstellt:
-```md
+```php
 ...
 ...
  22 # Default github account: pytherik
