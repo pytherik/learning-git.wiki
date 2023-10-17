@@ -5,7 +5,7 @@
 Zuerst muss für jeden Account ein SSH key erzeugt werden
 
 ```
-ssh-keygen -t ed25519
+$ ssh-keygen -t ed25519
 Generating public/private ed25519 key pair.
 
 # file kann beliebig benannt werden
