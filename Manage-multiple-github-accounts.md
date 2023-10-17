@@ -34,7 +34,7 @@ $ start-ssh-agent.cmd
 ```
 ### SSH Agent
 
-danach werden die private keys im SSH Agent eingetragen:
+danach werden die **private** keys im SSH Agent eingetragen:
 ```
 $ ssh-add -l   # Auflistung aller vorhandenen Einträge
 The agent has no identities.
@@ -46,7 +46,7 @@ $ ssh-add -l    # sieht dann in etwa so aus:
 ```
 ### github: public key hinterlegen
 
-Jetzt muss auf jedem github Account ein eigener public key hinterlegt werden:
+Jetzt müssen auf jedem github Account die eben erzeugten **public** keys hinterlegt werden:
 ```
 $ cat ~/.ssh/id_erik-berndt.pub
  ssh-ed25519 AAA...F4n kdeb@kdeb 
