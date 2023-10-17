@@ -14,6 +14,7 @@ Enter file in which to save the key (/home/kdeb/.ssh/id_ed25519): id_erik-berndt
 # passphrase kann leer bleiben  
 Enter passphrase (empty for no passphrase):       
 Enter same passphrase again: 
+
 Your identification has been saved in id_erik-berndt
 Your public key has been saved in id_erik-berndt.pub
 The key fingerprint is:
