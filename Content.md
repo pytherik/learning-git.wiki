@@ -9,5 +9,6 @@
 #### [Timetraveling and Undo](https://github.com/pytherik/learning-git/wiki/Timetraveling-and-Undo)
 ### [Configuration](https://github.com/pytherik/learning-git/wiki/Configuration)
 ### [Github Basics](https://github.com/pytherik/learning-git/wiki/Github-Basics)
+### [Manage multiple git accounts](https://github.com/pytherik/learning-git/wiki/Manage-multiple-github-accounts)
 
 
