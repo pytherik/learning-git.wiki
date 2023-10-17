@@ -105,3 +105,5 @@ in der ~/.ssh/config eingetragen hat verwenden:
 $ git clone git@github.com:pytherik/<name_des_repos>.git  # beim default account ist keine zusätzliche Angabe nötig!
 $ git clone git@erik-berndt:erik-berndt/<name_des_repos>.git # hier aber schon!!
 ```
+> default account weil der hier gewählte Hostname dem von github vorgegebenen entspricht, d.h  
+> beim kopieren der SSH-Adresse sowieso eingetragen ist!!
