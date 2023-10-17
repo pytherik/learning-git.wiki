@@ -97,3 +97,11 @@ Hi pytherik! You've successfully authenticated, but GitHub does not provide shel
 $ ssh -T git@erik-berndt
 Hi erik-berndt! You've successfully authenticated, but GitHub does not provide shell access.
 ```
+### git clone 
+
+zum klonen vom jeweiligen Account muss man den Alias Host, den man  
+in der ~/.ssh/config eingetragen hat verwenden:
+```
+$ git clone git@github.com:pytherik/<name_des_repos>.git  # beim default account ist keine zusätzliche Angabe nötig!
+$ git clone git@erik-berndt:erik-berndt/<name_des_repos>.git # hier aber schon!!
+```
