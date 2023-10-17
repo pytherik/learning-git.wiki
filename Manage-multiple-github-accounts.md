@@ -7,8 +7,12 @@ Zuerst muss für jeden Account ein SSH key erzeugt werden
 ```
 ssh-keygen -t ed25519
 Generating public/private ed25519 key pair.
-Enter file in which to save the key (/home/kdeb/.ssh/id_ed25519): id_erik-berndt  # Name kann beliebig gewählt werden
-Enter passphrase (empty for no passphrase):       # kann leer bleiben
+
+# Name kann beliebig gewählt werden
+Enter file in which to save the key (/home/kdeb/.ssh/id_ed25519): id_erik-berndt
+
+# passphrase kann leer bleiben  
+Enter passphrase (empty for no passphrase):       
 Enter same passphrase again: 
 Your identification has been saved in id_erik-berndt
 Your public key has been saved in id_erik-berndt.pub
@@ -19,12 +23,6 @@ The key's randomart image is:
 |=o+=Boo          |
 |oBoB+ö           |
 |=.L.B * .        |
-|.z . # B         |
-|  . * S O        |
-|..+... .         |
-|.+ =             |
-|  E .            |
-|                 |
 +----[SHA256]-----+
 ```
 > Auf Windows muss eventuell der SSH Agent nachinstalliert werden:  
@@ -61,12 +59,11 @@ und dort einen aussagekräftigen Namen wählen
  
 ### SSH config file 
 
-wenn noch keine config Datei existiert, muss diese angelegt werden:
-```
-$ touch ~/.ssh/config
-```
+wenn noch keine config Datei existiert, muss diese angelegt werden:  
+  
 darin wird für jeden Account ein Eintrag erstellt:
 ```php
+# ~/.ssh/config
 ...
 ...
  22 # Default github account: pytherik
